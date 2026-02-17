@@ -1,0 +1,6 @@
+@AclToolApi_HostAddress = http://localhost:5030
+
+GET {{AclToolApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
